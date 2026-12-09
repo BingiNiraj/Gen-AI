@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DDR Report Generator — Applied AI Builder Assignment
 
 > **AI Generalist | Applied AI Builder — DDR Report Generation**
@@ -201,3 +202,6 @@ de-duplication, and renderer output (all 7 sections present).
 
 See `docs/SUBMISSION.md` for the Loom video script, submission checklist, and
 live-demo / Google Drive instructions.
+=======
+# Gen-AI
+>>>>>>> 302b99d4ac1a88f59e23ec79d2b710d4e7d4fd42
